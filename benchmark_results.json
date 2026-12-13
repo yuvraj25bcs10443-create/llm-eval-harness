@@ -1,0 +1,59 @@
+{
+  "task_count": 60,
+  "models_evaluated": [
+    "model_alpha",
+    "model_beta",
+    "model_gamma",
+    "model_delta"
+  ],
+  "pass_rates": {
+    "model_alpha": 0.9833,
+    "model_beta": 0.75,
+    "model_gamma": 0.5667,
+    "model_delta": 0.1667
+  },
+  "inter_rater_agreement_beta_vs_gold": {
+    "n_items": 60,
+    "raw_agreement": 0.9833,
+    "cohens_kappa": 0.9565,
+    "macro_f1": 0.9783
+  },
+  "pairwise_win_rates": {
+    "model_alpha": {
+      "comparisons": 180,
+      "wins": 91.0,
+      "ties": 87.0,
+      "losses": 2.0,
+      "win_rate": 0.7472
+    },
+    "model_beta": {
+      "comparisons": 180,
+      "wins": 68.0,
+      "ties": 77.0,
+      "losses": 35.0,
+      "win_rate": 0.5917
+    },
+    "model_delta": {
+      "comparisons": 180,
+      "wins": 25.0,
+      "ties": 22.0,
+      "losses": 133.0,
+      "win_rate": 0.2
+    },
+    "model_gamma": {
+      "comparisons": 180,
+      "wins": 49.0,
+      "ties": 68.0,
+      "losses": 63.0,
+      "win_rate": 0.4611
+    }
+  },
+  "regression_diff_beta_to_alpha": {
+    "regression_count": 1,
+    "improvement_count": 15,
+    "unchanged_count": 44,
+    "regression_failure_breakdown": {
+      "edge_case_failure": 1
+    }
+  }
+}
